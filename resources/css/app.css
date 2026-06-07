@@ -1,0 +1,366 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+    scroll-behavior: auto;
+    overflow-x: hidden;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+section {
+    scroll-margin-top: 5rem;
+}
+
+@layer utilities {
+    .animate-float {
+        animation: float 6s ease-in-out infinite;
+    }
+
+    .animate-glow {
+        animation: glow 2.8s ease-in-out infinite;
+    }
+
+    .animate-pulse-soft {
+        animation: pulse-soft 3s ease-in-out infinite;
+    }
+
+    .animate-slide-up {
+        animation: slide-up 0.6s ease-out;
+    }
+
+    .animate-fade-in {
+        animation: fade-in 0.8s ease-out;
+    }
+
+    .animate-scale-in {
+        animation: scale-in 0.5s ease-out;
+    }
+
+    .animate-shimmer {
+        animation: shimmer 2s infinite;
+    }
+
+    .animate-bounce-soft {
+        animation: bounce-soft 2s ease-in-out infinite;
+    }
+
+    .animate-rotate-slow {
+        animation: rotate-slow 20s linear infinite;
+    }
+
+    .animate-blob {
+        animation: blob 7s infinite;
+    }
+
+    .animate-blob-delay-1 {
+        animation-delay: 2s;
+    }
+
+    .animate-blob-delay-2 {
+        animation-delay: 4s;
+    }
+
+    .animate-pulse-glow {
+        animation: pulse-glow 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    }
+
+    .animate-slide-left {
+        animation: slide-left 0.7s ease-out;
+    }
+
+    .animate-gradient {
+        animation: gradient 3s ease infinite;
+        background-size: 200% 200%;
+    }
+
+    .hide-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+
+    .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+
+    .animate-photo-float {
+        animation: photo-float 8s ease-in-out infinite;
+    }
+
+    .text-gradient {
+        @apply bg-gradient-to-r from-brand-dark via-brand-cream to-brand-dark bg-clip-text text-transparent;
+    }
+
+    .btn-primary-gradient {
+        @apply inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-brand-dark via-brand-cream to-brand-dark px-8 py-4 text-base font-semibold text-brand-cream shadow-lg transition hover:-translate-y-0.5 hover:scale-105;
+    }
+
+    /* High-contrast CTA: cream background with dark text for readability */
+    .btn-cta {
+        @apply inline-flex items-center justify-center gap-3 rounded-full px-8 py-4 text-base font-semibold bg-brand-cream text-brand-dark shadow-md transition duration-200 transform hover:-translate-y-0.5 hover:scale-105 hover:bg-brand-cream/90 border border-transparent;
+    }
+
+    .btn-elegant-gradient {
+        @apply inline-flex items-center justify-center gap-3 rounded-full px-8 py-4 text-base font-semibold text-white shadow-xl shadow-coffee-brown/25 transition duration-300 transform;
+        background: linear-gradient(
+            90deg,
+            #ab1509 0%,
+            #fff7d3 32%,
+            #ab1509 68%,
+            #ab1509 100%
+        );
+        background-size: 200% 200%;
+        animation: gradient-shift 6s ease infinite;
+    }
+
+    .btn-elegant-gradient:hover {
+        transform: translateY(-1px) scale(1.01);
+    }
+
+    .text-gradient-animated {
+        @apply bg-clip-text text-transparent;
+        background-image: linear-gradient(
+            90deg,
+            #ab1509 0%,
+            #fff7d3 25%,
+            #ab1509 50%,
+            #fff7d3 75%,
+            #ab1509 100%
+        );
+        background-size: 300% 300%;
+        animation: gradient-text-shift 6s ease infinite;
+    }
+
+    .card-surface {
+        @apply relative h-full overflow-hidden rounded-[2.5rem] border-2 border-brand-dark/30 bg-brand-cream/95 shadow-brand-dark/10 transition-all duration-500 hover:-translate-y-3 hover:shadow-2xl hover:border-brand-dark/50 hover:shadow-brand-dark/20;
+    }
+
+    .card-panel {
+        @apply relative z-10 space-y-1 p-5 flex flex-col flex-grow bg-gradient-to-br from-brand-cream/95 to-brand-cream/80;
+    }
+
+    .accent-panel {
+        @apply rounded-2xl bg-gradient-to-br from-brand-cream/75 to-brand-peach/40 p-6 border-2 border-brand-dark/10 transition hover:border-brand-dark/30 hover:shadow-md;
+    }
+
+    .cookie-pattern {
+        background-image:
+            radial-gradient(
+                circle at 15% 25%,
+                rgba(90, 46, 32, 0.06) 0,
+                transparent 22%
+            ),
+            radial-gradient(
+                circle at 80% 10%,
+                rgba(90, 46, 32, 0.06) 0,
+                transparent 18%
+            ),
+            radial-gradient(
+                circle at 40% 80%,
+                rgba(255, 247, 211, 0.9) 0,
+                transparent 15%
+            );
+        background-size: 100% 100%;
+    }
+
+    /* subtle readable text shadow for paragraphs on warm backgrounds */
+    .text-soft-shadow {
+        text-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+    }
+}
+
+@keyframes float {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes glow {
+    0%,
+    100% {
+        box-shadow: 0 0 0 rgba(251, 191, 36, 0.35);
+    }
+    50% {
+        box-shadow: 0 0 40px rgba(251, 191, 36, 0.15);
+    }
+}
+
+@keyframes pulse-soft {
+    0%,
+    100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.8;
+    }
+}
+
+@keyframes slide-up {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fade-in {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes scale-in {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: -1000px 0;
+    }
+    100% {
+        background-position: 1000px 0;
+    }
+}
+
+@keyframes bounce-soft {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+    25% {
+        transform: translateY(-8px);
+    }
+    75% {
+        transform: translateY(-4px);
+    }
+}
+
+@keyframes rotate-slow {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes blob {
+    0%,
+    100% {
+        transform: translate(0, 0) scale(1);
+    }
+    25% {
+        transform: translate(20px, -50px) scale(1.1);
+    }
+    50% {
+        transform: translate(-20px, 20px) scale(0.9);
+    }
+    75% {
+        transform: translate(50px, 50px) scale(1.05);
+    }
+}
+
+@keyframes pulse-glow {
+    0%,
+    100% {
+        opacity: 0.8;
+        box-shadow: 0 0 20px rgba(251, 146, 60, 0.4);
+    }
+    50% {
+        opacity: 1;
+        box-shadow: 0 0 40px rgba(251, 146, 60, 0.7);
+    }
+}
+
+@keyframes slide-left {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes gradient {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes gradient-text-shift {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes photo-float {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.scroll-reveal {
+    /* Scroll reveal animation disabled */
+    opacity: 1;
+    transform: translateY(0);
+    transition: none;
+}
+
+.scroll-reveal-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.scroll-bounce-visible {
+    animation: bounce-in 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes bounce-in {
+    0% {
+        transform: translateY(30px);
+    }
+    60% {
+        transform: translateY(-10px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}

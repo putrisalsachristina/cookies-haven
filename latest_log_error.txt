@@ -1,0 +1,257 @@
+﻿
+storage\logs\laravel.log:131513:[previous exception] [object] 
+(PDOException(code: 42S22): SQLSTATE[42S22]: Column not found: 1054 Unknown 
+column 'discount_percentage' in 'field list' at C:/Users/HYPE AMD/cookies_shop/
+vendor/laravel/framework/src/Illuminate/Database/MySqlConnection.php:47)
+storage\logs\laravel.log:131543:#28 C:/Users/HYPE AMD/cookies_shop/vendor/larav
+el/framework/src/Illuminate/View/Middleware/ShareErrorsFromSession.php(48): Ill
+uminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carr
+y():194}:195}(Object(Illuminate/Http/Request))
+storage\logs\laravel.log:131544:#29 C:/Users/HYPE AMD/cookies_shop/vendor/larav
+el/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/View/Middlew
+are/ShareErrorsFromSession->handle(Object(Illuminate/Http/Request), 
+Object(Closure))
+storage\logs\laravel.log:131587:[2026-06-01 05:49:08] local.ERROR: The 
+"--columns" option does not exist. {"exception":"[object] 
+(Symfony\\Component\\Console\\Exception\\RuntimeException(code: 0): The 
+\"--columns\" option does not exist. at C:/Users/HYPE 
+AMD/cookies_shop/vendor/symfony/console/Input/ArgvInput.php:226)
+storage\logs\laravel.log:131603:[2026-06-01 05:49:33] local.ERROR: 
+SQLSTATE[42S22]: Column not found: 1054 Unknown column 'discount_percentage' 
+in 'field list' (Connection: mysql, Host: 127.0.0.1, Port: 3306, Database: 
+cookies_shop, SQL: insert into `products` (`name`, `price`, 
+`discount_percentage`, `stock`, `image`, `description`, `is_best_seller`, 
+`updated_at`, `created_at`) values (Cookies Lotus, 10000, 20, 5, 
+products/6hHk1pTJ9osoBCG0GyzJybeNSj9kSlQ1ZuCcX3vd.jpg, Cookies dengan cita 
+rasa khas lotus biscoff yang caramelized dan creamy, cocok untuk pencinta 
+dessert manis premium., 0, 2026-06-01 05:49:33, 2026-06-01 05:49:33)) 
+{"userId":1,"exception":"[object] (Illuminate\\Database\\QueryException(code: 
+42S22): SQLSTATE[42S22]: Column not found: 1054 Unknown column 
+'discount_percentage' in 'field list' (Connection: mysql, Host: 127.0.0.1, 
+Port: 3306, Database: cookies_shop, SQL: insert into `products` (`name`, 
+`price`, `discount_percentage`, `stock`, `image`, `description`, 
+`is_best_seller`, `updated_at`, `created_at`) values (Cookies Lotus, 10000, 
+20, 5, products/6hHk1pTJ9osoBCG0GyzJybeNSj9kSlQ1ZuCcX3vd.jpg, Cookies dengan 
+cita rasa khas lotus biscoff yang caramelized dan creamy, cocok untuk pencinta 
+dessert manis premium., 0, 2026-06-01 05:49:33, 2026-06-01 05:49:33)) at 
+C:/Users/HYPE AMD/cookies_shop/vendor/laravel/framework/src/Illuminate/Database
+/Connection.php:841)
+storage\logs\laravel.log:131631:#26 C:/Users/HYPE AMD/cookies_shop/vendor/larav
+el/framework/src/Illuminate/View/Middleware/ShareErrorsFromSession.php(48): Ill
+uminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carr
+y():194}:195}(Object(Illuminate/Http/Request))
+storage\logs\laravel.log:131632:#27 C:/Users/HYPE AMD/cookies_shop/vendor/larav
+el/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/View/Middlew
+are/ShareErrorsFromSession->handle(Object(Illuminate/Http/Request), 
+Object(Closure))
+storage\logs\laravel.log:131675:[previous exception] [object] 
+(PDOException(code: 42S22): SQLSTATE[42S22]: Column not found: 1054 Unknown 
+column 'discount_percentage' in 'field list' at C:/Users/HYPE AMD/cookies_shop/
+vendor/laravel/framework/src/Illuminate/Database/MySqlConnection.php:47)
+storage\logs\laravel.log:131705:#28 C:/Users/HYPE AMD/cookies_shop/vendor/larav
+el/framework/src/Illuminate/View/Middleware/ShareErrorsFromSession.php(48): Ill
+uminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carr
+y():194}:195}(Object(Illuminate/Http/Request))
+storage\logs\laravel.log:131706:#29 C:/Users/HYPE AMD/cookies_shop/vendor/larav
+el/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/View/Middlew
+are/ShareErrorsFromSession->handle(Object(Illuminate/Http/Request), 
+Object(Closure))
+storage\logs\laravel.log:131749:[2026-06-01 05:50:04] local.ERROR: 
+SQLSTATE[42S22]: Column not found: 1054 Unknown column 'discount_percentage' 
+in 'field list' (Connection: mysql, Host: 127.0.0.1, Port: 3306, Database: 
+cookies_shop, SQL: insert into `products` (`name`, `price`, 
+`discount_percentage`, `stock`, `image`, `description`, `is_best_seller`, 
+`updated_at`, `created_at`) values (Cookies Lotus, 10000, 20, 5, 
+products/ZDgtFwLryC1EnXEVibUO1PFTmOpHrkjEbHW3DOYT.jpg, Cookies dengan cita 
+rasa khas lotus biscoff yang caramelized dan creamy, cocok untuk pencinta 
+dessert manis premium., 0, 2026-06-01 05:50:04, 2026-06-01 05:50:04)) 
+{"userId":1,"exception":"[object] (Illuminate\\Database\\QueryException(code: 
+42S22): SQLSTATE[42S22]: Column not found: 1054 Unknown column 
+'discount_percentage' in 'field list' (Connection: mysql, Host: 127.0.0.1, 
+Port: 3306, Database: cookies_shop, SQL: insert into `products` (`name`, 
+`price`, `discount_percentage`, `stock`, `image`, `description`, 
+`is_best_seller`, `updated_at`, `created_at`) values (Cookies Lotus, 10000, 
+20, 5, products/ZDgtFwLryC1EnXEVibUO1PFTmOpHrkjEbHW3DOYT.jpg, Cookies dengan 
+cita rasa khas lotus biscoff yang caramelized dan creamy, cocok untuk pencinta 
+dessert manis premium., 0, 2026-06-01 05:50:04, 2026-06-01 05:50:04)) at 
+C:/Users/HYPE AMD/cookies_shop/vendor/laravel/framework/src/Illuminate/Database
+/Connection.php:841)
+storage\logs\laravel.log:131777:#26 C:/Users/HYPE AMD/cookies_shop/vendor/larav
+el/framework/src/Illuminate/View/Middleware/ShareErrorsFromSession.php(48): Ill
+uminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carr
+y():194}:195}(Object(Illuminate/Http/Request))
+storage\logs\laravel.log:131778:#27 C:/Users/HYPE AMD/cookies_shop/vendor/larav
+el/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/View/Middlew
+are/ShareErrorsFromSession->handle(Object(Illuminate/Http/Request), 
+Object(Closure))
+storage\logs\laravel.log:131821:[previous exception] [object] 
+(PDOException(code: 42S22): SQLSTATE[42S22]: Column not found: 1054 Unknown 
+column 'discount_percentage' in 'field list' at C:/Users/HYPE AMD/cookies_shop/
+vendor/laravel/framework/src/Illuminate/Database/MySqlConnection.php:47)
+storage\logs\laravel.log:131851:#28 C:/Users/HYPE AMD/cookies_shop/vendor/larav
+el/framework/src/Illuminate/View/Middleware/ShareErrorsFromSession.php(48): Ill
+uminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carr
+y():194}:195}(Object(Illuminate/Http/Request))
+storage\logs\laravel.log:131852:#29 C:/Users/HYPE AMD/cookies_shop/vendor/larav
+el/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/View/Middlew
+are/ShareErrorsFromSession->handle(Object(Illuminate/Http/Request), 
+Object(Closure))
+storage\logs\laravel.log:131895:[2026-06-01 05:51:27] local.ERROR: 
+SQLSTATE[42S22]: Column not found: 1054 Unknown column 'discount_percentage' 
+in 'field list' (Connection: mysql, Host: 127.0.0.1, Port: 3306, Database: 
+cookies_shop, SQL: insert into `products` (`name`, `price`, 
+`discount_percentage`, `stock`, `image`, `description`, `is_best_seller`, 
+`updated_at`, `created_at`) values (Cookies Lotus, 10000, 20, 4, 
+products/IUZ3uvv75B0KnsASPHL3pdxI2OmjBUYGH2uEmroD.jpg, Cookies dengan cita 
+rasa khas lotus biscoff yang caramelized dan creamy, cocok untuk pencinta 
+dessert manis premium., 0, 2026-06-01 05:51:27, 2026-06-01 05:51:27)) 
+{"userId":1,"exception":"[object] (Illuminate\\Database\\QueryException(code: 
+42S22): SQLSTATE[42S22]: Column not found: 1054 Unknown column 
+'discount_percentage' in 'field list' (Connection: mysql, Host: 127.0.0.1, 
+Port: 3306, Database: cookies_shop, SQL: insert into `products` (`name`, 
+`price`, `discount_percentage`, `stock`, `image`, `description`, 
+`is_best_seller`, `updated_at`, `created_at`) values (Cookies Lotus, 10000, 
+20, 4, products/IUZ3uvv75B0KnsASPHL3pdxI2OmjBUYGH2uEmroD.jpg, Cookies dengan 
+cita rasa khas lotus biscoff yang caramelized dan creamy, cocok untuk pencinta 
+dessert manis premium., 0, 2026-06-01 05:51:27, 2026-06-01 05:51:27)) at 
+C:/Users/HYPE AMD/cookies_shop/vendor/laravel/framework/src/Illuminate/Database
+/Connection.php:841)
+storage\logs\laravel.log:131923:#26 C:/Users/HYPE AMD/cookies_shop/vendor/larav
+el/framework/src/Illuminate/View/Middleware/ShareErrorsFromSession.php(48): Ill
+uminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carr
+y():194}:195}(Object(Illuminate/Http/Request))
+storage\logs\laravel.log:131924:#27 C:/Users/HYPE AMD/cookies_shop/vendor/larav
+el/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/View/Middlew
+are/ShareErrorsFromSession->handle(Object(Illuminate/Http/Request), 
+Object(Closure))
+storage\logs\laravel.log:131967:[previous exception] [object] 
+(PDOException(code: 42S22): SQLSTATE[42S22]: Column not found: 1054 Unknown 
+column 'discount_percentage' in 'field list' at C:/Users/HYPE AMD/cookies_shop/
+vendor/laravel/framework/src/Illuminate/Database/MySqlConnection.php:47)
+storage\logs\laravel.log:131997:#28 C:/Users/HYPE AMD/cookies_shop/vendor/larav
+el/framework/src/Illuminate/View/Middleware/ShareErrorsFromSession.php(48): Ill
+uminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carr
+y():194}:195}(Object(Illuminate/Http/Request))
+storage\logs\laravel.log:131998:#29 C:/Users/HYPE AMD/cookies_shop/vendor/larav
+el/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/View/Middlew
+are/ShareErrorsFromSession->handle(Object(Illuminate/Http/Request), 
+Object(Closure))
+storage\logs\laravel.log:132041:[2026-06-01 05:53:18] local.ERROR: 
+SQLSTATE[42S22]: Column not found: 1054 Unknown column 'discount_percentage' 
+in 'field list' (Connection: mysql, Host: 127.0.0.1, Port: 3306, Database: 
+cookies_shop, SQL: insert into `products` (`name`, `price`, 
+`discount_percentage`, `stock`, `image`, `description`, `is_best_seller`, 
+`updated_at`, `created_at`) values (Cookies Lotus, 10000, 20, 4, 
+products/51DvQwEOJXj4Ve56oTTIFieEfX1j4Voic5cT8eey.jpg, Cookies dengan cita 
+rasa khas lotus biscoff yang caramelized dan creamy, cocok untuk pencinta 
+dessert manis premium., 0, 2026-06-01 05:53:18, 2026-06-01 05:53:18)) 
+{"userId":1,"exception":"[object] (Illuminate\\Database\\QueryException(code: 
+42S22): SQLSTATE[42S22]: Column not found: 1054 Unknown column 
+'discount_percentage' in 'field list' (Connection: mysql, Host: 127.0.0.1, 
+Port: 3306, Database: cookies_shop, SQL: insert into `products` (`name`, 
+`price`, `discount_percentage`, `stock`, `image`, `description`, 
+`is_best_seller`, `updated_at`, `created_at`) values (Cookies Lotus, 10000, 
+20, 4, products/51DvQwEOJXj4Ve56oTTIFieEfX1j4Voic5cT8eey.jpg, Cookies dengan 
+cita rasa khas lotus biscoff yang caramelized dan creamy, cocok untuk pencinta 
+dessert manis premium., 0, 2026-06-01 05:53:18, 2026-06-01 05:53:18)) at 
+C:/Users/HYPE AMD/cookies_shop/vendor/laravel/framework/src/Illuminate/Database
+/Connection.php:841)
+storage\logs\laravel.log:132069:#26 C:/Users/HYPE AMD/cookies_shop/vendor/larav
+el/framework/src/Illuminate/View/Middleware/ShareErrorsFromSession.php(48): Ill
+uminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carr
+y():194}:195}(Object(Illuminate/Http/Request))
+storage\logs\laravel.log:132070:#27 C:/Users/HYPE AMD/cookies_shop/vendor/larav
+el/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/View/Middlew
+are/ShareErrorsFromSession->handle(Object(Illuminate/Http/Request), 
+Object(Closure))
+storage\logs\laravel.log:132113:[previous exception] [object] 
+(PDOException(code: 42S22): SQLSTATE[42S22]: Column not found: 1054 Unknown 
+column 'discount_percentage' in 'field list' at C:/Users/HYPE AMD/cookies_shop/
+vendor/laravel/framework/src/Illuminate/Database/MySqlConnection.php:47)
+storage\logs\laravel.log:132143:#28 C:/Users/HYPE AMD/cookies_shop/vendor/larav
+el/framework/src/Illuminate/View/Middleware/ShareErrorsFromSession.php(48): Ill
+uminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carr
+y():194}:195}(Object(Illuminate/Http/Request))
+storage\logs\laravel.log:132144:#29 C:/Users/HYPE AMD/cookies_shop/vendor/larav
+el/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/View/Middlew
+are/ShareErrorsFromSession->handle(Object(Illuminate/Http/Request), 
+Object(Closure))
+storage\logs\laravel.log:132187:[2026-06-01 05:55:31] local.ERROR: 
+SQLSTATE[42S22]: Column not found: 1054 Unknown column 'discount_percentage' 
+in 'field list' (Connection: mysql, Host: 127.0.0.1, Port: 3306, Database: 
+cookies_shop, SQL: insert into `products` (`name`, `price`, 
+`discount_percentage`, `stock`, `image`, `description`, `is_best_seller`, 
+`updated_at`, `created_at`) values (Cookies Lotus, 10000, 20, 4, 
+products/WLb7eoAYyIHnjCFxMURpZJRB2CrkHmvn8CTzTBGz.jpg, Cookies dengan cita 
+rasa khas lotus biscoff yang caramelized dan creamy, cocok untuk pencinta 
+dessert manis premium., 0, 2026-06-01 05:55:31, 2026-06-01 05:55:31)) 
+{"userId":1,"exception":"[object] (Illuminate\\Database\\QueryException(code: 
+42S22): SQLSTATE[42S22]: Column not found: 1054 Unknown column 
+'discount_percentage' in 'field list' (Connection: mysql, Host: 127.0.0.1, 
+Port: 3306, Database: cookies_shop, SQL: insert into `products` (`name`, 
+`price`, `discount_percentage`, `stock`, `image`, `description`, 
+`is_best_seller`, `updated_at`, `created_at`) values (Cookies Lotus, 10000, 
+20, 4, products/WLb7eoAYyIHnjCFxMURpZJRB2CrkHmvn8CTzTBGz.jpg, Cookies dengan 
+cita rasa khas lotus biscoff yang caramelized dan creamy, cocok untuk pencinta 
+dessert manis premium., 0, 2026-06-01 05:55:31, 2026-06-01 05:55:31)) at 
+C:/Users/HYPE AMD/cookies_shop/vendor/laravel/framework/src/Illuminate/Database
+/Connection.php:841)
+storage\logs\laravel.log:132215:#26 C:/Users/HYPE AMD/cookies_shop/vendor/larav
+el/framework/src/Illuminate/View/Middleware/ShareErrorsFromSession.php(48): Ill
+uminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carr
+y():194}:195}(Object(Illuminate/Http/Request))
+storage\logs\laravel.log:132216:#27 C:/Users/HYPE AMD/cookies_shop/vendor/larav
+el/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/View/Middlew
+are/ShareErrorsFromSession->handle(Object(Illuminate/Http/Request), 
+Object(Closure))
+storage\logs\laravel.log:132259:[previous exception] [object] 
+(PDOException(code: 42S22): SQLSTATE[42S22]: Column not found: 1054 Unknown 
+column 'discount_percentage' in 'field list' at C:/Users/HYPE AMD/cookies_shop/
+vendor/laravel/framework/src/Illuminate/Database/MySqlConnection.php:47)
+storage\logs\laravel.log:132289:#28 C:/Users/HYPE AMD/cookies_shop/vendor/larav
+el/framework/src/Illuminate/View/Middleware/ShareErrorsFromSession.php(48): Ill
+uminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carr
+y():194}:195}(Object(Illuminate/Http/Request))
+storage\logs\laravel.log:132290:#29 C:/Users/HYPE AMD/cookies_shop/vendor/larav
+el/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/View/Middlew
+are/ShareErrorsFromSession->handle(Object(Illuminate/Http/Request), 
+Object(Closure))
+storage\logs\laravel.log:132333:[2026-06-01 05:56:11] local.ERROR: 
+SQLSTATE[42S22]: Column not found: 1054 Unknown column 'discount_percentage' 
+in 'field list' (Connection: mysql, Host: 127.0.0.1, Port: 3306, Database: 
+cookies_shop, SQL: insert into `products` (`name`, `price`, 
+`discount_percentage`, `stock`, `image`, `description`, `is_best_seller`, 
+`updated_at`, `created_at`) values (Cookies Lotus, 10000, 0, 10, 
+products/8Y2rrIZzt64cie8tKf7eMD3blRd30TAlu3ZtIa3Z.jpg, bb, 0, 2026-06-01 
+05:56:11, 2026-06-01 05:56:11)) {"userId":1,"exception":"[object] 
+(Illuminate\\Database\\QueryException(code: 42S22): SQLSTATE[42S22]: Column 
+not found: 1054 Unknown column 'discount_percentage' in 'field list' 
+(Connection: mysql, Host: 127.0.0.1, Port: 3306, Database: cookies_shop, SQL: 
+insert into `products` (`name`, `price`, `discount_percentage`, `stock`, 
+`image`, `description`, `is_best_seller`, `updated_at`, `created_at`) values 
+(Cookies Lotus, 10000, 0, 10, 
+products/8Y2rrIZzt64cie8tKf7eMD3blRd30TAlu3ZtIa3Z.jpg, bb, 0, 2026-06-01 
+05:56:11, 2026-06-01 05:56:11)) at C:/Users/HYPE AMD/cookies_shop/vendor/larave
+l/framework/src/Illuminate/Database/Connection.php:841)
+storage\logs\laravel.log:132361:#26 C:/Users/HYPE AMD/cookies_shop/vendor/larav
+el/framework/src/Illuminate/View/Middleware/ShareErrorsFromSession.php(48): Ill
+uminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carr
+y():194}:195}(Object(Illuminate/Http/Request))
+storage\logs\laravel.log:132362:#27 C:/Users/HYPE AMD/cookies_shop/vendor/larav
+el/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/View/Middlew
+are/ShareErrorsFromSession->handle(Object(Illuminate/Http/Request), 
+Object(Closure))
+storage\logs\laravel.log:132405:[previous exception] [object] 
+(PDOException(code: 42S22): SQLSTATE[42S22]: Column not found: 1054 Unknown 
+column 'discount_percentage' in 'field list' at C:/Users/HYPE AMD/cookies_shop/
+vendor/laravel/framework/src/Illuminate/Database/MySqlConnection.php:47)
+storage\logs\laravel.log:132435:#28 C:/Users/HYPE AMD/cookies_shop/vendor/larav
+el/framework/src/Illuminate/View/Middleware/ShareErrorsFromSession.php(48): Ill
+uminate/Pipeline/Pipeline->{closure:{closure:Illuminate/Pipeline/Pipeline::carr
+y():194}:195}(Object(Illuminate/Http/Request))
+storage\logs\laravel.log:132436:#29 C:/Users/HYPE AMD/cookies_shop/vendor/larav
+el/framework/src/Illuminate/Pipeline/Pipeline.php(219): Illuminate/View/Middlew
+are/ShareErrorsFromSession->handle(Object(Illuminate/Http/Request), 
+Object(Closure))
+
+
